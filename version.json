@@ -1,5 +1,5 @@
 {
-  "version": "1.36",
+  "version": "1.37",
   "url": "https://www.rustore.ru/catalog/app/ru.nimbx.voice",
-  "notes": ""
+  "notes": "Новая озвучка: голос Gemini (Algieba), при недоступности голоса предлагается другая модель"
 }
